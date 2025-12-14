@@ -1,0 +1,22 @@
+:root {
+  --primary: #fff;
+  --bg: #343D4B; 
+  --color-primary-inverded: #000;
+  --colog-bg-card: #272E37;
+  --color-bg-main: #222831;
+  --gradient: background: linear-gradient(90.8deg, rgba(144, 217, 224, 0.9) 0.2%, rgba(84, 96, 230, 0.9) 100%);
+  --gradient-inverted: background: linear-gradient(256.33deg, rgba(144, 217, 224, 0.9) 9.04%, rgba(84, 96, 230, 0.9) 92.2%);
+  --font: "Montserrat", sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--primary);
+  margin: 0 auto;
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
